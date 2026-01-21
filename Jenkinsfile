@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/kabirpathan09/my-java-app.git'
+                checkout scm
             }
         }
 
